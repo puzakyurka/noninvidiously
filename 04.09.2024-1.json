@@ -1,0 +1,25 @@
+{
+    "name": "Anne Allen",
+    "age": 90,
+    "address": {
+        "street": "Murphy Roads",
+        "city": "Douglasstad",
+        "state": "Montana",
+        "zip": "30970"
+    },
+    "contact": {
+        "phone": "730-944-9013x70713",
+        "servicePhone": "800734124"
+    },
+    "birthday": "1935-07-03",
+    "ip": "77.161.88.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Green shoulder hand support. Couple kid us foot information again.\nTeam Congress crime right. Well list receive care offer full happy. Again consumer read night point.",
+        "bio": "Play first happen cultural with must. Policy many wide budget above. Degree necessary here challenge cultural.\nSell build leg knowledge. Against personal difficult future training."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}

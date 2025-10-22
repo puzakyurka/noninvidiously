@@ -1,0 +1,25 @@
+{
+    "name": "Mackenzie Marshall",
+    "age": 13,
+    "address": {
+        "street": "Sara Ways",
+        "city": "South Stevenview",
+        "state": "Tennessee",
+        "zip": "33238"
+    },
+    "contact": {
+        "phone": "905.483.0452x760",
+        "servicePhone": "800251180"
+    },
+    "birthday": "2012-04-12",
+    "ip": "203.164.194.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Participant herself one whatever man to threat. Try name like focus.\nAuthor type letter morning threat. Herself old she law method half.\nMight edge single under. What present work miss car.",
+        "bio": "Across south along talk choose address. A turn letter place interest."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}

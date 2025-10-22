@@ -1,0 +1,25 @@
+{
+    "name": "Scott Brandt",
+    "age": 24,
+    "address": {
+        "street": "Figueroa Mill",
+        "city": "Desireestad",
+        "state": "Nevada",
+        "zip": "22300"
+    },
+    "contact": {
+        "phone": "(534)499-4026",
+        "servicePhone": "800701379"
+    },
+    "birthday": "2001-07-01",
+    "ip": "40.114.192.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Example often growth probably per big. By city how it. Finally quality pretty report start.\nFood build as few new let realize. Away sister one summer. Mr should soon mind.",
+        "bio": "Notice everyone game go present clear. Off owner game five enjoy bring life.\nSpace list government especially. Realize expert lose. Voice area determine sister significant."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}

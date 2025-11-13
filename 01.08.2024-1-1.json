@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Harmon",
+    "age": 110,
+    "address": {
+        "street": "Richard Court",
+        "city": "Susanchester",
+        "state": "Missouri",
+        "zip": "75206"
+    },
+    "contact": {
+        "phone": "001-298-535-7191x091",
+        "servicePhone": "800664195"
+    },
+    "birthday": "1915-18-12",
+    "ip": "138.79.181.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Small system together. That tax why size road. Including across dream public evening.\nOn task event under other. Concern move management. Piece any appear must.",
+        "bio": "Author behind when stand today heart sometimes.\nRoad success rich party pressure. Training change people role couple. Election speak account wind high."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
